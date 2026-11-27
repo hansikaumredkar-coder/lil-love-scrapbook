@@ -318,3 +318,43 @@ footer {
   margin: 0;
   font-weight: 700;
 }
+.story-timeline {
+  max-width: 560px;
+  margin: 24px auto;
+  padding: 20px;
+  border-radius: 20px;
+  background: #e8ddff;
+  text-align: left;
+}
+
+.story-timeline > h3 {
+  margin: 0 0 18px;
+  color: #98638f;
+  text-align: center;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  margin-top: 10px;
+  border: 2px solid #fff;
+  border-radius: 14px;
+  background: #fffaf0;
+}
+
+.timeline-dot {
+  font-size: 1.6rem;
+}
+
+.timeline-item h4 {
+  margin: 2px 0 5px;
+  color: #98638f;
+}
+
+.timeline-item p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 0.9rem;
+}
