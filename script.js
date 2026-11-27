@@ -16,3 +16,23 @@ tabs.forEach((tab) => {
     });
   });
 });
+const memoryButton = document.getElementById("memory-button");
+const memoryNote = document.getElementById("memory-note");
+const memoryMessage = document.getElementById("memory-message");
+
+const tinyMemories = [
+  "A little hello that turned into a whole conversation. 💌",
+  "That time we laughed so much over something silly. 🧸",
+  "A simple check-in that made the day feel brighter. 🌷",
+  "One of those moments when talking felt easy and cozy. ☁️",
+  "A memory still waiting to be made—our next little adventure! ✨"
+];
+
+let memoryIndex = 0;
+
+memoryButton.addEventListener("click", () => {
+  memoryMessage.textContent = tinyMemories[memoryIndex];
+  memoryNote.hidden = false;
+
+  memoryIndex = (memoryIndex + 1) % tinyMemories.length;
+});
