@@ -261,3 +261,60 @@ footer {
     grid-template-columns: 1fr;
   }
 }
+.memory-jar {
+  max-width: 520px;
+  margin: 24px auto 0;
+  padding: 20px;
+  border: 2px dashed #c9a7c8;
+  border-radius: 20px;
+  background: #fffaf0;
+}
+
+.jar-sticker {
+  font-size: 2.5rem;
+}
+
+.memory-jar h3 {
+  margin: 8px 0;
+  color: #98638f;
+}
+
+.memory-jar p {
+  margin: 10px auto;
+}
+
+.jar-button {
+  border: 2px solid white;
+  border-radius: 14px;
+  padding: 11px 18px;
+  background: #e8ddff;
+  color: #55465a;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 2px 4px 0 #8b71912b;
+}
+
+.jar-button:hover {
+  transform: translateY(-2px);
+}
+
+.jar-note {
+  margin: 16px auto 0;
+  padding: 15px;
+  max-width: 420px;
+  border: 1px solid #f1d28b;
+  border-radius: 8px;
+  background: #fff0b8;
+  box-shadow: 2px 3px 0 #8b719122;
+  transform: rotate(-1deg);
+}
+
+.jar-note[hidden] {
+  display: none;
+}
+
+.jar-note p {
+  margin: 0;
+  font-weight: 700;
+}
