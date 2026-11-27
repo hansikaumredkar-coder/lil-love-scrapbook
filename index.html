@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Little Love Scrapbook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <p class="tiny-note">♡ a little place for our memories ♡</p>
+    <h1>Little Love Scrapbook 💌</h1>
+    <p class="subtitle">two hearts, a thousand tiny moments</p>
+  </header>
+
+  <nav class="page-tabs" aria-label="Scrapbook pages">
+    <button class="tab active" data-page="home">🏡 Home</button>
+    <button class="tab" data-page="memories">📸 Memories</button>
+    <button class="tab" data-page="love-note">💌 Love Note</button>
+    <button class="tab" data-page="dreams">☁️ Our Dreams</button>
+  </nav>
+
+  <main class="scrapbook">
+    <section class="page active" id="home">
+      <div class="sticker">🧸</div>
+      <h2>Welcome to our little world!</h2>
+      <p>A scrapbook filled with sweet memories, tiny surprises, and lots of love.</p>
+      <div class="doodle-row">🌷 ✨ 💗 🦋 ✨ 🌷</div>
+    </section>
+
+    <section class="page" id="memories" hidden>
+      <div class="sticker">📷</div>
+      <h2>Our Memory Garden</h2>
+      <p>Little moments that deserve to be kept forever.</p>
+      <div class="memory-placeholder">🌸 Add your favorite memories here 🌸</div>
+    </section>
+
+    <section class="page" id="love-note" hidden>
+      <div class="sticker">💌</div>
+      <h2>A Little Love Note</h2>
+      <p class="letter">To my favorite person,<br><br>
+        Thank you for making ordinary days feel special. Here’s to all the little moments still waiting for us. ♡
+      </p>
+    </section>
+
+    <section class="page" id="dreams" hidden>
+      <div class="sticker">☁️</div>
+      <h2>Our Little Dream List</h2>
+      <p>All the lovely things we hope to do together someday.</p>
+      <ul class="dream-list">
+        <li>☐ Watch the stars together</li>
+        <li>☐ Take silly photos</li>
+        <li>☐ Visit a place we both dream of</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>made with little bits of love ♡</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
