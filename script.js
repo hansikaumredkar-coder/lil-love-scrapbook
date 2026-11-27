@@ -36,3 +36,12 @@ memoryButton.addEventListener("click", () => {
 
   memoryIndex = (memoryIndex + 1) % tinyMemories.length;
 });
+const secretButton = document.getElementById("secret-button");
+const secretMessage = document.getElementById("secret-message");
+
+secretButton.addEventListener("click", () => {
+  secretMessage.hidden = !secretMessage.hidden;
+  secretButton.textContent = secretMessage.hidden
+    ? "Open your letter 💌"
+    : "Close your letter ✨";
+});
