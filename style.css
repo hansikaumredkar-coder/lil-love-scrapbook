@@ -396,3 +396,55 @@ footer {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+.secret-envelope {
+  max-width: 500px;
+  margin: 26px auto 0;
+  padding: 22px;
+  border: 2px dashed #c9a7c8;
+  border-radius: 20px;
+  background: var(--cream);
+}
+
+.envelope-icon {
+  font-size: 2.8rem;
+}
+
+.secret-envelope h3 {
+  margin: 8px 0 16px;
+  color: #98638f;
+}
+
+.secret-button {
+  border: 2px solid white;
+  border-radius: 14px;
+  padding: 11px 18px;
+  background: var(--pink);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 2px 4px 0 #8b71912b;
+}
+
+.secret-button:hover {
+  transform: translateY(-2px);
+}
+
+.secret-message {
+  margin: 16px auto 0;
+  max-width: 420px;
+  padding: 18px;
+  border: 1px solid #e6c6d8;
+  border-radius: 12px;
+  background: var(--lavender);
+  transform: rotate(-1deg);
+}
+
+.secret-message[hidden] {
+  display: none;
+}
+
+.secret-message p {
+  margin: 0;
+  line-height: 1.7;
+}
