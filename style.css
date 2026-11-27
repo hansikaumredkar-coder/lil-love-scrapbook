@@ -466,3 +466,47 @@ footer {
   display: block;
   border-radius: 10px;
 }
+.dream-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.dream-card {
+  padding: 18px 12px;
+  border: 2px solid #fff;
+  border-radius: 16px;
+  background: var(--yellow);
+  box-shadow: 3px 4px 0 #8b71912b;
+  font-size: 1.8rem;
+}
+
+.dream-card:nth-child(4n + 2) {
+  background: var(--blue);
+}
+
+.dream-card:nth-child(4n + 3) {
+  background: var(--pink);
+}
+
+.dream-card:nth-child(4n) {
+  background: var(--lavender);
+}
+
+.dream-card h3 {
+  margin: 8px 0;
+  color: #98638f;
+  font-size: 1rem;
+}
+
+.dream-card p {
+  margin: 6px auto;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 520px) {
+  .dream-cards {
+    grid-template-columns: 1fr;
+  }
+}
